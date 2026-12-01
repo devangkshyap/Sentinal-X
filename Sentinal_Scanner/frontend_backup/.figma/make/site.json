@@ -1,0 +1,14 @@
+{
+  "title": "SecProbe A Security Command Center",
+  "description": "SecProbe A vulnerability management, attack surface intelligence, and security operations platform.",
+  "icons": {
+    "icon": "/favicon.svg"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,4103 @@
+{
+  "project": "SecProbe A",
+  "protected_directory": "SecProbe A/",
+  "generated_utc": "2026-10-11T10:31:41.0390236Z",
+  "source_line_content_included": false,
+  "intended_changes": [
+    "Use the central SecProbe A identity for user-facing application and artifact metadata.",
+    "Rename active manual-controller symbols and retain legacy import aliases.",
+    "Prefer SECPROBE_* environment settings while retaining SECPROBE_* fallback behavior.",
+    "Use secprobe-a as the engine identifier for newly created scans and findings.",
+    "Preserve stored tenant/schema identifiers, legacy provenance, historical fixtures, and the protected SecProbe A directory."
+  ],
+  "protected_tree_hash_manifest": "session-state/files/SecProbe A-integrity-baseline.sha256",
+  "match_count": 681,
+  "references": [
+    {
+      "path": "cli\\commands.py",
+      "line": 45,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "cli\\commands.py",
+      "line": 217,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "cli\\commands.py",
+      "line": 490,
+      "reference": "SECPROBE_scan_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "cli\\commands.py",
+      "line": 491,
+      "reference": "SECPROBE_sast_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "cli\\commands.py",
+      "line": 700,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "cli\\commands.py",
+      "line": 703,
+      "reference": "SECPROBE_API_KEY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "cli\\commands.py",
+      "line": 709,
+      "reference": "SECPROBE_API_KEY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\.env.example",
+      "line": 27,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\.env.example",
+      "line": 75,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\.env.example",
+      "line": 78,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\.env.example",
+      "line": 80,
+      "reference": "SECPROBE_API_KEY_CONTEXTS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\.env.example",
+      "line": 82,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "CLI_README.md",
+      "line": 58,
+      "reference": "SECPROBE_ENABLE_CELERY",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "CLI_README.md",
+      "line": 93,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "CLI_README.md",
+      "line": 98,
+      "reference": "SECPROBE_MAX_SCAN_DEPTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "CLI_README.md",
+      "line": 123,
+      "reference": "SECPROBE_NUCLEI_BIN",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "CLI_README.md",
+      "line": 139,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "CLI_README.md",
+      "line": 172,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 45,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 217,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 490,
+      "reference": "SECPROBE_scan_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 491,
+      "reference": "SECPROBE_sast_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 700,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 703,
+      "reference": "SECPROBE_API_KEY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\cli\\commands.py",
+      "line": 709,
+      "reference": "SECPROBE_API_KEY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\API_ROUTES.md",
+      "line": 207,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\API_ROUTES.md",
+      "line": 208,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\API_ROUTES.md",
+      "line": 209,
+      "reference": "SECPROBE_API_KEY_CONTEXTS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\API_ROUTES.md",
+      "line": 212,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\API_ROUTES.md",
+      "line": 213,
+      "reference": "SECPROBE_API_KEY_CONTEXTS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\API_ROUTES.md",
+      "line": 267,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\report_service.py",
+      "line": 39,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\report_service.py",
+      "line": 40,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\report_service.py",
+      "line": 49,
+      "reference": "SecProbe A",
+      "category": "user-facing-or-generated-output"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\finding_service.py",
+      "line": 20,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\finding_service.py",
+      "line": 21,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 49,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 56,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 68,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 69,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 100,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 101,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 117,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 120,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 121,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 124,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 126,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 130,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 131,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 133,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 137,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 139,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 144,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 151,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 154,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 156,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 163,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 165,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 170,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 177,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 178,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 182,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 183,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 184,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\services\\scan_service.py",
+      "line": 202,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 121,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 123,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 227,
+      "reference": "SECPROBE_ALLOWED_ORIGINS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 267,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 268,
+      "reference": "SECPROBE_browser",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 268,
+      "reference": "SecProbe ABrowserController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 269,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 277,
+      "reference": "SECPROBE_scan_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 278,
+      "reference": "SECPROBE_sast_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 279,
+      "reference": "SECPROBE_evidence_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 291,
+      "reference": "SECPROBE_VERIFY_TLS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 337,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 588,
+      "reference": "SECPROBE_scan_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 589,
+      "reference": "SECPROBE_sast_",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 1140,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 1252,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 1293,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 1616,
+      "reference": "SECPROBE_MAX_SCAN_DEPTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 1633,
+      "reference": "SECPROBE_MAX_REQUEST_TIMEOUT",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 2132,
+      "reference": "SECPROBE_MAX_DAST_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 2284,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 2310,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 2315,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 2568,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 3214,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 3224,
+      "reference": "SECPROBE_ENABLE_CELERY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 3298,
+      "reference": "SECPROBE_ENABLE_CELERY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 3445,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 3666,
+      "reference": "SECPROBE_MAX_SAST_FILES",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 3889,
+      "reference": "SECPROBE_SAST_ANALYZER_TIMEOUT_SECONDS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 4534,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 4995,
+      "reference": "SECPROBE_SCAN_TIMEOUT_SECONDS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 5121,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 6549,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 6794,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 7294,
+      "reference": "SECPROBE_browser",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 7309,
+      "reference": "SECPROBE_browser",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\api_server.py",
+      "line": 7315,
+      "reference": "SECPROBE_browser",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\template_trust.py",
+      "line": 10,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\template_trust.py",
+      "line": 25,
+      "reference": "SecProbe A",
+      "category": "user-facing-or-generated-output"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\template_trust.py",
+      "line": 34,
+      "reference": "SECPROBE_NUCLEI_TRUST_CONFIG",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\template_trust.py",
+      "line": 37,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\template_trust.py",
+      "line": 70,
+      "reference": "SecProbe A",
+      "category": "user-facing-or-generated-output"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_2a4f9cb8-9e50-4fef-95ca-023030405ff6_127.0.0.1_8443.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_2d518c8f-c527-439a-9e91-e4553f3f5042_juice-shophub.io.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 43,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 44,
+      "reference": "SECPROBE_HOME",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 44,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 48,
+      "reference": "SECPROBE_TOOLS_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 48,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 52,
+      "reference": "SECPROBE_MANAGED_NUCLEI_BIN",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 61,
+      "reference": "SECPROBE_NUCLEI_TEMPLATE_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 61,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\integrations\\nuclei_manager.py",
+      "line": 68,
+      "reference": "SECPROBE_NUCLEI_BIN",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\utils\\auth_profiles.py",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\utils\\auth_profiles.py",
+      "line": 102,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\utils\\audit_logger.py",
+      "line": 6,
+      "reference": "SECPROBE_audit",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2258,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2275,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2277,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2326,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2343,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2345,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2405,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_00fd5c6e-e6bc-4415-9850-2ceac49c21ff_testasp.vulnweb.com.json",
+      "line": 2840,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\scanner\\utils\\observability.py",
+      "line": 40,
+      "reference": "SECPROBE_scans_total",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\utils\\observability.py",
+      "line": 41,
+      "reference": "SECPROBE_scan_duration_seconds",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\utils\\cvss_calculator.py",
+      "line": 285,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\__init__.py",
+      "line": 3,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\__init__.py",
+      "line": 4,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\__init__.py",
+      "line": 6,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\__init__.py",
+      "line": 6,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\proxy.py",
+      "line": 6,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\proxy.py",
+      "line": 10,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\proxy.py",
+      "line": 23,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\proxy.py",
+      "line": 47,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\proxy.py",
+      "line": 92,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\mitm_addon.py",
+      "line": 10,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\mitm_addon.py",
+      "line": 122,
+      "reference": "SECPROBE_request_id",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\mitm_addon.py",
+      "line": 133,
+      "reference": "SECPROBE_request_id",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\utils\\response_intelligence.py",
+      "line": 126,
+      "reference": "SECPROBE_MUTATION_MODEL",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\certificates.py",
+      "line": 33,
+      "reference": "SECPROBE_CA_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\certificates.py",
+      "line": 79,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\certificates.py",
+      "line": 86,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\certificates.py",
+      "line": 87,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\browser_launcher.py",
+      "line": 11,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\browser_launcher.py",
+      "line": 32,
+      "reference": "SECPROBE_BROWSER_PROFILE_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\browser_launcher.py",
+      "line": 35,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\manual\\browser_launcher.py",
+      "line": 49,
+      "reference": "SecProbe ABrowserController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\reporting\\json_export.py",
+      "line": 20,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\storage\\db.py",
+      "line": 12,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\storage\\db.py",
+      "line": 22,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\template_trust.py",
+      "line": 10,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\template_trust.py",
+      "line": 25,
+      "reference": "SecProbe A",
+      "category": "user-facing-or-generated-output"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\template_trust.py",
+      "line": 34,
+      "reference": "SECPROBE_NUCLEI_TRUST_CONFIG",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\template_trust.py",
+      "line": 37,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\template_trust.py",
+      "line": 70,
+      "reference": "SecProbe A",
+      "category": "user-facing-or-generated-output"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 43,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 44,
+      "reference": "SECPROBE_HOME",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 44,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 48,
+      "reference": "SECPROBE_TOOLS_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 48,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 52,
+      "reference": "SECPROBE_MANAGED_NUCLEI_BIN",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 61,
+      "reference": "SECPROBE_NUCLEI_TEMPLATE_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 61,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\integrations\\nuclei_manager.py",
+      "line": 68,
+      "reference": "SECPROBE_NUCLEI_BIN",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\target_policy.py",
+      "line": 52,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\target_policy.py",
+      "line": 84,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\target_policy.py",
+      "line": 129,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\ssrf_protection.py",
+      "line": 24,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\rate_limiter.py",
+      "line": 12,
+      "reference": "SECPROBE_ENABLE_REDIS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 12,
+      "reference": "SECPROBE_sec_key_123",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 12,
+      "reference": "SecProbe AHQ",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 21,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 33,
+      "reference": "SecProbe AHQ",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 58,
+      "reference": "SECPROBE_API_KEY_CONTEXTS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 81,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 152,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\security\\enterprise_auth.py",
+      "line": 162,
+      "reference": "SecProbe AHQ",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\scans.py",
+      "line": 27,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\scans.py",
+      "line": 43,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\scans.py",
+      "line": 54,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\scans.py",
+      "line": 68,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\scans.py",
+      "line": 80,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\reports.py",
+      "line": 21,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\reports.py",
+      "line": 35,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\reports.py",
+      "line": 54,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\findings.py",
+      "line": 21,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\app\\api\\findings.py",
+      "line": 32,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 11,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 31,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 55,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 71,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 83,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\SecProbe_MODULE_INVENTORY.md",
+      "line": 90,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\scanner\\modules\\dom_xss_scanner.py",
+      "line": 9,
+      "reference": "SECPROBE_dom_xss",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\modules\\dom_xss_scanner.py",
+      "line": 18,
+      "reference": "SECPROBE_dom_xss",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "docs\\scanner-pipeline-baseline.md",
+      "line": 57,
+      "reference": "SECPROBE_PAGE_TIMEOUT_MS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\scanner-pipeline-baseline.md",
+      "line": 57,
+      "reference": "SECPROBE_READINESS_TIMEOUT_MS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\scanner-pipeline-baseline.md",
+      "line": 58,
+      "reference": "SECPROBE_LAZY_CONTENT_WAIT_MS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\scanner-pipeline-baseline.md",
+      "line": 58,
+      "reference": "SECPROBE_HASH_ROUTE_WAIT_MS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\scanner-pipeline-baseline.md",
+      "line": 64,
+      "reference": "SECPROBE_MAX_CRAWL_PAGES",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\scanner\\manual\\__init__.py",
+      "line": 3,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\__init__.py",
+      "line": 4,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\__init__.py",
+      "line": 6,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\__init__.py",
+      "line": 6,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\proxy.py",
+      "line": 6,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\proxy.py",
+      "line": 10,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\proxy.py",
+      "line": 23,
+      "reference": "SecProbe AProxyController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\proxy.py",
+      "line": 47,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\proxy.py",
+      "line": 92,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\mitm_addon.py",
+      "line": 10,
+      "reference": "SecProbe AMITMAddon",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\mitm_addon.py",
+      "line": 122,
+      "reference": "SECPROBE_request_id",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\mitm_addon.py",
+      "line": 133,
+      "reference": "SECPROBE_request_id",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\certificates.py",
+      "line": 33,
+      "reference": "SECPROBE_CA_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\certificates.py",
+      "line": 79,
+      "reference": "SecProbe ACAManager",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\certificates.py",
+      "line": 86,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\certificates.py",
+      "line": 87,
+      "reference": "SecProbe A",
+      "category": "persisted-schema-or-provenance-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\browser_launcher.py",
+      "line": 11,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\browser_launcher.py",
+      "line": 32,
+      "reference": "SECPROBE_BROWSER_PROFILE_DIR",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\browser_launcher.py",
+      "line": 35,
+      "reference": "SECPROBE_home",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\manual\\browser_launcher.py",
+      "line": 49,
+      "reference": "SecProbe ABrowserController",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "docs\\API_SECURITY.md",
+      "line": 30,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\API_SECURITY.md",
+      "line": 33,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "docs\\API_SECURITY.md",
+      "line": 34,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\__init__.py",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\worker.py",
+      "line": 12,
+      "reference": "SECPROBE_worker",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\sequence_runner.py",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "tests\\test_SECPROBE_module_integration.py",
+      "line": 33,
+      "reference": "SecProbe AModuleIntegrationTests",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\scheduler.py",
+      "line": 5,
+      "reference": "SECPROBE_scheduler",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "tests\\test_workflow_center.py",
+      "line": 174,
+      "reference": "SECPROBE_ENABLE_CELERY",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\redis_state.py",
+      "line": 19,
+      "reference": "SECPROBE_ENABLE_REDIS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\redis_state.py",
+      "line": 42,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\redis_state.py",
+      "line": 49,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\redis_state.py",
+      "line": 57,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "tests\\test_terminal_service.py",
+      "line": 301,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_terminal_service.py",
+      "line": 302,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_terminal_service.py",
+      "line": 319,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_terminal_service.py",
+      "line": 320,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_terminal_service.py",
+      "line": 352,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_terminal_service.py",
+      "line": 353,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_sequence_workflows.py",
+      "line": 211,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_security_hardening.py",
+      "line": 99,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_security_hardening.py",
+      "line": 100,
+      "reference": "SECPROBE_API_KEY_CONTEXTS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_security_hardening.py",
+      "line": 101,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 170,
+      "reference": "SECPROBE_MAX_CRAWL_PAGES",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 173,
+      "reference": "SECPROBE_PAGE_TIMEOUT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 176,
+      "reference": "SECPROBE_READINESS_TIMEOUT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 179,
+      "reference": "SECPROBE_LAZY_CONTENT_WAIT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 182,
+      "reference": "SECPROBE_HASH_ROUTE_WAIT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 186,
+      "reference": "SECPROBE_DISCOVERY_TIMEOUT",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 188,
+      "reference": "SECPROBE_MAX_CRAWL_API_REQUESTS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 209,
+      "reference": "SECPROBE_DAST_STATIC_CRAWL",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\crawler.py",
+      "line": 249,
+      "reference": "SECPROBE_BROWSER_POLICY_CONCURRENCY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 36,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 37,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 440,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 441,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 450,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 451,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 459,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_risk_engine.py",
+      "line": 480,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\core\\authorization_matrix.py",
+      "line": 307,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "tests\\test_repository_acquisition.py",
+      "line": 183,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\audit_logger.py",
+      "line": 6,
+      "reference": "SECPROBE_audit",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 58,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 59,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 60,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 68,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 84,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 252,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 260,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 268,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 277,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 506,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 507,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 508,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 544,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 545,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 546,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 586,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 587,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 588,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 612,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 613,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 633,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_reporting_exports.py",
+      "line": 634,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_pdf_report_layout.py",
+      "line": 45,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_pdf_report_layout.py",
+      "line": 46,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_pdf_report_layout.py",
+      "line": 49,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_pdf_report_layout.py",
+      "line": 54,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_pdf_report_layout.py",
+      "line": 78,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_pdf_report_layout.py",
+      "line": 79,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 40,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 41,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 44,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 48,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 285,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 291,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 296,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_nuclei_integration.py",
+      "line": 301,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_module_execution_paths.py",
+      "line": 139,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_module_execution_paths.py",
+      "line": 147,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_live_scan_deferred_forms.py",
+      "line": 73,
+      "reference": "SECPROBE_SCAN_TIMEOUT_SECONDS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_integrations.py",
+      "line": 461,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_integrations.py",
+      "line": 503,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_integrations.py",
+      "line": 516,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_integrations.py",
+      "line": 538,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_integrations.py",
+      "line": 539,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\storage\\db.py",
+      "line": 12,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\storage\\db.py",
+      "line": 22,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "tests\\test_finding_normalization.py",
+      "line": 80,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_finding_normalization.py",
+      "line": 84,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_finding_normalization.py",
+      "line": 301,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_finding_normalization.py",
+      "line": 344,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_finding_normalization.py",
+      "line": 398,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_finding_normalization.py",
+      "line": 417,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_deep_discovery_and_safe_policy.py",
+      "line": 94,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_deep_discovery_and_safe_policy.py",
+      "line": 107,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_deep_discovery_and_safe_policy.py",
+      "line": 125,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_dashboard_summary.py",
+      "line": 61,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_compliance_engine.py",
+      "line": 416,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_compliance_engine.py",
+      "line": 417,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_compliance_engine.py",
+      "line": 418,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_cli.py",
+      "line": 281,
+      "reference": "SECPROBE_scan_scan",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_cli.py",
+      "line": 307,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_cli.py",
+      "line": 333,
+      "reference": "SECPROBE_scan_scan",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_cli.py",
+      "line": 345,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_backend_storage_configuration.py",
+      "line": 31,
+      "reference": "SECPROBE_ENABLE_POSTGRES",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_backend_storage_configuration.py",
+      "line": 42,
+      "reference": "SECPROBE_ENABLE_POSTGRES",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_backend_cors.py",
+      "line": 27,
+      "reference": "SECPROBE_ALLOWED_ORIGINS",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\target_policy.py",
+      "line": 52,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\target_policy.py",
+      "line": 84,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\target_policy.py",
+      "line": 129,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "tests\\test_attack_surface.py",
+      "line": 203,
+      "reference": "SECPROBE_DAST_STATIC_CRAWL",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_attack_surface.py",
+      "line": 259,
+      "reference": "SECPROBE_DAST_STATIC_CRAWL",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_attack_surface.py",
+      "line": 317,
+      "reference": "SECPROBE_DAST_STATIC_CRAWL",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\ssrf_protection.py",
+      "line": 24,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "tests\\test_attack_path_engine.py",
+      "line": 47,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "tests\\test_attack_path_engine.py",
+      "line": 225,
+      "reference": "SECPROBE_ENABLE_CELERY",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\rate_limiter.py",
+      "line": 12,
+      "reference": "SECPROBE_ENABLE_REDIS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "tests\\test_ai_security_analyst.py",
+      "line": 737,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 12,
+      "reference": "SECPROBE_sec_key_123",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 12,
+      "reference": "SecProbe AHQ",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 21,
+      "reference": "SECPROBE_ENTERPRISE_AUTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 33,
+      "reference": "SecProbe AHQ",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 58,
+      "reference": "SECPROBE_API_KEY_CONTEXTS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 81,
+      "reference": "SECPROBE_API_TENANT_ID",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 152,
+      "reference": "SECPROBE_API_KEYS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\security\\enterprise_auth.py",
+      "line": 162,
+      "reference": "SecProbe AHQ",
+      "category": "internal-symbol-or-home-path-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\reporting\\json_export.py",
+      "line": 20,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend_fastapi_backup\\requirements.txt",
+      "line": 6,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "secprobe.egg-info\\PKG-INFO",
+      "line": 85,
+      "reference": "SECPROBE_ENABLE_CELERY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "secprobe.egg-info\\PKG-INFO",
+      "line": 120,
+      "reference": "SECPROBE_ALLOW_PRIVATE_TARGETS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "secprobe.egg-info\\PKG-INFO",
+      "line": 125,
+      "reference": "SECPROBE_MAX_SCAN_DEPTH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "secprobe.egg-info\\PKG-INFO",
+      "line": 150,
+      "reference": "SECPROBE_NUCLEI_BIN",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "secprobe.egg-info\\PKG-INFO",
+      "line": 166,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "secprobe.egg-info\\PKG-INFO",
+      "line": 199,
+      "reference": "SECPROBE_DB_PATH",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\observability.py",
+      "line": 40,
+      "reference": "SECPROBE_scans_total",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\observability.py",
+      "line": 41,
+      "reference": "SECPROBE_scan_duration_seconds",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_310bb6ac-b6be-4d45-9378-02ba206d8577_127.0.0.1_5000.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\cvss_calculator.py",
+      "line": 285,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\auth_profiles.py",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\auth_profiles.py",
+      "line": 102,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "build\\lib\\scanner\\utils\\response_intelligence.py",
+      "line": 126,
+      "reference": "SECPROBE_MUTATION_MODEL",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\modules\\dom_xss_scanner.py",
+      "line": 9,
+      "reference": "SECPROBE_dom_xss",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "build\\lib\\scanner\\modules\\dom_xss_scanner.py",
+      "line": 18,
+      "reference": "SECPROBE_dom_xss",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "frontend\\src\\App.tsx",
+      "line": 355,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\core\\authorization_matrix.py",
+      "line": 307,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 170,
+      "reference": "SECPROBE_MAX_CRAWL_PAGES",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 173,
+      "reference": "SECPROBE_PAGE_TIMEOUT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 176,
+      "reference": "SECPROBE_READINESS_TIMEOUT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 179,
+      "reference": "SECPROBE_LAZY_CONTENT_WAIT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 182,
+      "reference": "SECPROBE_HASH_ROUTE_WAIT_MS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 186,
+      "reference": "SECPROBE_DISCOVERY_TIMEOUT",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 188,
+      "reference": "SECPROBE_MAX_CRAWL_API_REQUESTS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 209,
+      "reference": "SECPROBE_DAST_STATIC_CRAWL",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\crawler.py",
+      "line": 249,
+      "reference": "SECPROBE_BROWSER_POLICY_CONCURRENCY",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\scheduler.py",
+      "line": 5,
+      "reference": "SECPROBE_scheduler",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\sequence_runner.py",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\core\\__init__.py",
+      "line": 1,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\core\\worker.py",
+      "line": 12,
+      "reference": "SECPROBE_worker",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\redis_state.py",
+      "line": 19,
+      "reference": "SECPROBE_ENABLE_REDIS",
+      "category": "legacy-configuration-compatibility"
+    },
+    {
+      "path": "backend\\scanner\\core\\redis_state.py",
+      "line": 42,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\core\\redis_state.py",
+      "line": 49,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\scanner\\core\\redis_state.py",
+      "line": 57,
+      "reference": "SecProbe A",
+      "category": "needs-context-review"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_4274f398-7d6f-4841-9d54-384773a84d4f_juice-shophub.io.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_4274f398-7d6f-4841-9d54-384773a84d4f_juice-shophub.io.json",
+      "line": 1236,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_4274f398-7d6f-4841-9d54-384773a84d4f_juice-shophub.io.json",
+      "line": 1529,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_49ab7feb-9777-432e-bb4d-d335ca0bde68_127.0.0.1_8443.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_59c6047c-21c4-42a4-a159-094668e1cff7_juice-shophub.io.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_59c6047c-21c4-42a4-a159-094668e1cff7_juice-shophub.io.json",
+      "line": 1234,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_7ba81827-aefb-4755-8c13-5e8599bd45e6_127.0.0.1_8181.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_7ba81827-aefb-4755-8c13-5e8599bd45e6_127.0.0.1_8181.json",
+      "line": 1129,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1193,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1210,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1212,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1261,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1278,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1280,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_9707cb4f-132d-4301-bab8-f88acf9d9afd_testasp.vulnweb.com.json",
+      "line": 1363,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_a405a1b9-15d9-4814-92aa-473c0f46b5f2_127.0.0.1_8765_search.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_a405a1b9-15d9-4814-92aa-473c0f46b5f2_127.0.0.1_8765_search.json",
+      "line": 1410,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_b46116ef-3c57-4ebf-bed2-4e9f7a1fb305_testasp.vulnweb.com.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_c1138417-c608-4ee5-824b-0da95db533ae_testasp.vulnweb.com.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e4da7dc0-43ff-469a-adfa-77e09cf9cab4_127.0.0.1_51672.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 307,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 309,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 320,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 354,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 356,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 367,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 402,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 404,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 415,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 449,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 451,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 464,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 498,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 500,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 511,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 545,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 547,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 558,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 592,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 594,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 605,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 639,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 641,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 652,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 686,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 688,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 699,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 733,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 735,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 748,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 782,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 784,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 795,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 829,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 831,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 842,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 876,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 878,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 891,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 925,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 927,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 938,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 972,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 974,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 985,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1019,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1021,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1032,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1067,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1069,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1080,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1114,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1116,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1129,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1163,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1165,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1176,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1210,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1212,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1223,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1258,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1260,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1271,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1281,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1316,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1318,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1330,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1364,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1366,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1379,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1413,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1415,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1426,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1460,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1462,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1473,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1507,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1509,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1519,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1553,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1555,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1568,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1602,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1604,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1615,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1649,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1651,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1661,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1696,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1698,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1708,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1742,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1744,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1754,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1789,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1791,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1801,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1836,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1838,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1848,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1882,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1884,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1895,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1929,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1931,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1942,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1976,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1978,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 1989,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2023,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2025,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2036,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2070,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2072,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2083,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2117,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2119,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2130,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2164,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2166,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2177,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2211,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2213,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2224,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2258,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2260,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2272,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_cc98a19d-d83a-4c3e-bdbb-61282e5cd959_127.0.0.1_5000.json",
+      "line": 2286,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e57bfda4-83ec-44c6-9023-4b8ba27dce96_testasp.vulnweb.com.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e70dcbc2-48b4-4122-b01f-9341b7b5f837_127.0.0.1_5000.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 307,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 309,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 320,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 354,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 356,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 367,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 402,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 404,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 415,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 449,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 451,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 464,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 498,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 500,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 511,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 545,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 547,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 558,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 592,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 594,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 605,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 639,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 641,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 652,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 686,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 688,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 699,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 733,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 735,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 748,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 782,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 784,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 795,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 829,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 831,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 842,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 876,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 878,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 891,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 925,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 927,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 938,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 972,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 974,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 985,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1019,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1021,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1032,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1067,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1069,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1080,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1114,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1116,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1129,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1163,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1165,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1176,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1210,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1212,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1223,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1258,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1260,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1271,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1281,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1316,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1318,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1330,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1364,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1366,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1379,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1413,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1415,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1426,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1460,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1462,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1473,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1507,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1509,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1519,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1553,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1555,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1568,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1602,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1604,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1615,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1649,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1651,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1661,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1696,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1698,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1708,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1742,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1744,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1754,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1789,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1791,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1801,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1836,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1838,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1848,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1882,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1884,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1895,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1929,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1931,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1942,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1976,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1978,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 1989,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2023,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2025,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2036,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2070,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2072,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2083,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2117,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2119,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2130,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2164,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2166,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2177,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2211,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2213,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2224,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2258,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2260,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2272,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e5a96370-9ef2-46df-b3db-21371bc6259e_127.0.0.1_5000.json",
+      "line": 2385,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_e7afc82c-e685-444d-ad74-e62aa23090c6_127.0.0.1_8443.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_profile-1791459182515624400_127.0.0.1_8443.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_fe2de0d9-5d66-48ea-9508-7912b3a80282_juice-shophub.io.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_fe2de0d9-5d66-48ea-9508-7912b3a80282_juice-shophub.io.json",
+      "line": 1159,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_fe2de0d9-5d66-48ea-9508-7912b3a80282_juice-shophub.io.json",
+      "line": 1429,
+      "reference": "SECPROBE_ENABLE_GRPC_DAST",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_profile-1791459356798223900_127.0.0.1_8443.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    },
+    {
+      "path": "backend\\reports\\secprobe_scan_profile-1791459559663624600_127.0.0.1_8443.json",
+      "line": 2,
+      "reference": "SecProbe A",
+      "category": "tests-docs-historical-or-provenance"
+    }
+  ]
+}

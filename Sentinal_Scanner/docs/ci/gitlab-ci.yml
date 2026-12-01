@@ -1,0 +1,38 @@
+stages:
+  - scan
+  - gate
+
+variables:
+  SECPROBE_PROFILE: "standard"
+  SECPROBE_GATE_FAIL_ON: "high"
+  SECPROBE_GATE_MIN_SECURITY_SCORE: "80"
+
+secprobe_scan:
+  stage: scan
+  image: python:3.13
+  script:
+    - python -m pip install -e .
+    - secprobe scan "$SECPROBE_TARGET" --profile "$SECPROBE_PROFILE" --json-output secprobe-scan.json
+  artifacts:
+    when: always
+    paths:
+      - secprobe-scan.json
+    expire_in: 7 days
+
+secprobe_gate:
+  stage: gate
+  image: python:3.13
+  needs:
+    - job: secprobe_scan
+      artifacts: true
+  script:
+    - python -m pip install -e .
+    - scan_id="$(python -c 'import json; print(json.load(open("secprobe-scan.json", encoding="utf-8"))["scan_id"])')"
+    - secprobe gate "$scan_id" --fail-on "$SECPROBE_GATE_FAIL_ON" --min-security-score "$SECPROBE_GATE_MIN_SECURITY_SCORE"
+    - secprobe report "$scan_id" --format sarif --output secprobe.sarif
+    - secprobe report "$scan_id" --format junit --output secprobe.junit.xml
+  artifacts:
+    when: always
+    paths:
+      - secprobe.sarif
+      - secprobe.junit.xml

@@ -1,0 +1,14 @@
+{
+  "title": "Sentinal Security Command Center",
+  "description": "Sentinal vulnerability management, attack surface intelligence, and security operations platform.",
+  "icons": {
+    "icon": "/favicon.svg"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

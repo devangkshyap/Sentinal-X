@@ -1,0 +1,6 @@
+PRODUCT_NAME = "Sentinal"
+REPORT_PRODUCT_NAME = "Sentinal X"
+PRODUCT_SHORT_NAME = "Sentinal"
+PRODUCT_ID = "secprobe-a"
+PRODUCT_VERSION = "4.0.0"
+REPORT_AUTHOR = "Sentinal X Security Team"

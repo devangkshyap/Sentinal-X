@@ -1,0 +1,37 @@
+pipeline {
+    agent any
+    environment {
+        SECPROBE_PROFILE = 'standard'
+        SECPROBE_GATE_FAIL_ON = 'high'
+        SECPROBE_GATE_MIN_SECURITY_SCORE = '80'
+    }
+    stages {
+        stage('Install SecProbe A') {
+            steps {
+                sh 'python -m pip install -e .'
+            }
+        }
+        stage('Authorized scan') {
+            steps {
+                sh 'secprobe scan "$SECPROBE_TARGET" --profile "$SECPROBE_PROFILE" --json-output secprobe-scan.json'
+                stash name: 'secprobe-scan', includes: 'secprobe-scan.json'
+            }
+        }
+        stage('Security gate and reports') {
+            steps {
+                unstash 'secprobe-scan'
+                sh '''
+                    scan_id="$(python -c 'import json; print(json.load(open("secprobe-scan.json", encoding="utf-8"))["scan_id"])')"
+                    secprobe gate "$scan_id" --fail-on "$SECPROBE_GATE_FAIL_ON" --min-security-score "$SECPROBE_GATE_MIN_SECURITY_SCORE"
+                    secprobe report "$scan_id" --format sarif --output secprobe.sarif
+                    secprobe report "$scan_id" --format junit --output secprobe.junit.xml
+                '''
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'secprobe-scan.json,secprobe.sarif,secprobe.junit.xml', allowEmptyArchive: true
+                }
+            }
+        }
+    }
+}
