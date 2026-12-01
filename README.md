@@ -203,19 +203,6 @@ Users must obtain explicit permission from the system owner before conducting an
 
 The developer is not responsible for unauthorized use, misuse, or damage resulting from the use of this software.
 
-## Contributing
-
-Suggestions, bug reports, documentation improvements, and responsible contributions are welcome.
-
-Use GitHub Issues to report bugs or suggest improvements.
-
 ## Author
 
 **Devang Kashyap**
-
-
-## Project Status
-
-Sentinal X is under active development and continuous improvement.
-
-If you find this project useful, consider giving the repository a star.
