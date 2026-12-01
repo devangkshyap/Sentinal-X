@@ -139,12 +139,6 @@ Configure the backend using the project's documented application entry point and
 
 Ensure that the frontend API URL matches the backend configuration.
 
-### 8. Redis Configuration (Optional)
-
-Redis may be used for background services, caching, and task management, depending on the application configuration.
-
-Configure Redis only if required by the enabled services.
-
 ## Testing
 
 Sentinal X uses Pytest for backend testing and regression validation.
@@ -170,17 +164,6 @@ Human-readable security assessment reports containing vulnerability summaries, s
 ### JSON Reports
 
 Structured assessment data suitable for programmatic analysis, integration, and further processing.
-
-## Project Screenshots
-
-Screenshots will be added to demonstrate the following interfaces:
-
-- Main Dashboard
-- Scan Orbit
-- Real-Time Monitoring
-- Vulnerability Findings
-- Scan History
-- Security Reports
 
 ## Project Objectives
 
@@ -230,16 +213,9 @@ Use GitHub Issues to report bugs or suggest improvements.
 
 **Devang Kashyap**
 
-Computer Science Engineering Student | Cybersecurity Enthusiast
-
-GitHub: https://github.com/devangkshyap
 
 ## Project Status
 
 Sentinal X is under active development and continuous improvement.
-
----
-
-**Sentinal X — AI-Assisted Security Assessment for a Safer Digital Environment.**
 
 If you find this project useful, consider giving the repository a star.
