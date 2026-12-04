@@ -1,8 +1,8 @@
-# Sentinal X — AI-Powered Web Application Security Scanner
+# Sentinal X —  Web Application Security Scanner
 
 ## Overview
 
-**Sentinal X** is an AI-powered web application security and vulnerability assessment platform designed to simplify and automate security assessments.
+**Sentinal X** is an  web application security and vulnerability assessment platform designed to simplify and automate security assessments.
 
 The platform combines vulnerability detection, attack surface analysis, artificial intelligence, real-time monitoring, and comprehensive security reporting within a unified interface.
 
